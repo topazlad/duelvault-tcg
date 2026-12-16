@@ -1,0 +1,6 @@
+*.keystore
+*.jks
+*.apk
+*.idsig
+*.ap_
+.DS_Store
